@@ -1,0 +1,4 @@
+interface:
+  display_name: "Science Excavator · 科学挖掘机"
+  short_description: "挖掘自然科学问题、打磨研究思路与英文表达，减少防御性写作，推进关键实验与科学论证"
+  default_prompt: "Use $science-excavator to develop this natural-science research idea or polish this scientific draft: focus on the core question, propose feasible next steps, and remove AI-like phrasing and defensive padding while preserving the evidence and requested language."
